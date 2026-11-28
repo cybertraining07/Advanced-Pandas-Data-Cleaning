@@ -1,0 +1,5 @@
+product_id,product_name,category,standard_price
+P01,Laptop,Electronics,1200
+P02,Monitor,Electronics,300
+P03,Keyboard,Accessories,75
+P04,Mouse,Accessories,25

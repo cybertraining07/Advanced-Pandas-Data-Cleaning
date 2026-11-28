@@ -1,0 +1,6 @@
+customer_id,region,customer_type
+C01,Ontario,Business
+C02,Quebec,Individual
+C03,Alberta,Business
+C04,British Columbia,Individual
+C05,Manitoba,Business

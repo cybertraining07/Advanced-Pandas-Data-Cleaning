@@ -1,0 +1,5 @@
+product,category,total_quantity,total_revenue,order_count
+Laptop,Electronics,7.0,7680.0,3
+Monitor,Electronics,10.0,2940.0,4
+Mouse,Accessories,20.0,467.5,3
+Keyboard,Accessories,5.0,375.0,1

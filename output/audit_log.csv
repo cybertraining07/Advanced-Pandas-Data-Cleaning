@@ -1,0 +1,20 @@
+order_id,cleaning_status,cleaning_reason,customer_match,product_match,revenue_status
+3001,valid,,True,True,included
+3002,valid,,True,True,included
+3003,valid,,True,True,included
+3004,valid,,True,True,cancelled
+3005,valid,,True,True,included
+3006,quarantine,Missing quantity - investigation required,True,True,excluded
+3007,review,Missing discount - business review required,True,True,excluded
+3008,valid,,True,True,included
+3009,valid,,True,True,included
+3010,valid,,True,True,included
+3011,valid,,True,True,returned
+3012,valid,,True,True,included
+3013,valid,,True,False,included
+3014,valid,,False,True,included
+3015,quarantine,Quantity must be positive,True,True,excluded
+3016,quarantine,Discount outside valid range of 0 to 1,True,True,excluded
+3017,quarantine,Missing or nonpositive unit price,True,True,excluded
+3018,valid,,True,True,included
+3019,valid,,True,True,included

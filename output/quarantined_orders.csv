@@ -1,0 +1,5 @@
+order_id,order_date,product_id,customer_id,quantity,unit_price,discount,status,parsed_date,cleaning_status,cleaning_reason,region,customer_type,customer_match,product,category,product_match,gross_revenue,net_revenue,revenue_status
+3006,2026-07-14,P02,C03,,300,0.1,Completed,2026-07-14,quarantine,Missing quantity - investigation required,Alberta,Business,True,Monitor,Electronics,True,,,excluded
+3015,2026-08-18,P04,C01,-3.0,25,0.0,Completed,2026-08-18,quarantine,Quantity must be positive,Ontario,Business,True,Mouse,Accessories,True,-75.0,-75.0,excluded
+3016,2026-08-21,P03,C02,8.0,75,1.2,Completed,2026-08-21,quarantine,Discount outside valid range of 0 to 1,Quebec,Individual,True,Keyboard,Accessories,True,600.0,-119.99999999999997,excluded
+3017,2026-08-24,P01,C03,1.0,-1200,0.1,Completed,2026-08-24,quarantine,Missing or nonpositive unit price,Alberta,Business,True,Laptop,Electronics,True,-1200.0,-1080.0,excluded

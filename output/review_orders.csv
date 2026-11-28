@@ -1,0 +1,2 @@
+order_id,order_date,product_id,customer_id,quantity,unit_price,discount,status,parsed_date,cleaning_status,cleaning_reason,region,customer_type,customer_match,product,category,product_match,gross_revenue,net_revenue,revenue_status
+3007,2026-07-17,P03,C01,6.0,75,,Completed,2026-07-17,review,Missing discount - business review required,Ontario,Business,True,Keyboard,Accessories,True,450.0,,excluded

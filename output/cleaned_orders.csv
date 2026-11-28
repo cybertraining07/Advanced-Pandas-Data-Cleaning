@@ -1,0 +1,15 @@
+order_id,order_date,product_id,customer_id,quantity,unit_price,discount,status,parsed_date,cleaning_status,cleaning_reason,region,customer_type,customer_match,product,category,product_match,gross_revenue,net_revenue,revenue_status
+3001,2026-07-02,P01,C01,2.0,1200,0.1,Completed,2026-07-02,valid,,Ontario,Business,True,Laptop,Electronics,True,2400.0,2160.0,included
+3002,2026-07-04,P02,C02,3.0,300,0.05,Completed,2026-07-04,valid,,Quebec,Individual,True,Monitor,Electronics,True,900.0,855.0,included
+3003,04/07/2026,P03,C01,5.0,75,0.0,Completed,2026-07-04,valid,,Ontario,Business,True,Keyboard,Accessories,True,375.0,375.0,included
+3004,2026-07-08,P01,C03,1.0,1200,0.15,Cancelled,2026-07-08,valid,,Alberta,Business,True,Laptop,Electronics,True,1200.0,1020.0,cancelled
+3005,2026-07-11,P04,C02,4.0,25,0.0,Completed,2026-07-11,valid,,Quebec,Individual,True,Mouse,Accessories,True,100.0,100.0,included
+3008,2026-07-20,P01,C04,2.0,1200,0.05,Completed,2026-07-20,valid,,British Columbia,Individual,True,Laptop,Electronics,True,2400.0,2280.0,included
+3009,2026-08-01,P02,C02,2.0,300,0.0,Completed,2026-08-01,valid,,Quebec,Individual,True,Monitor,Electronics,True,600.0,600.0,included
+3010,2026-08-03,P04,C03,10.0,25,0.1,Completed,2026-08-03,valid,,Alberta,Business,True,Mouse,Accessories,True,250.0,225.0,included
+3011,2026-08-05,P03,C01,4.0,75,0.05,Returned,2026-08-05,valid,,Ontario,Business,True,Keyboard,Accessories,True,300.0,285.0,returned
+3012,2026-08-09,P01,C02,3.0,1200,0.1,Completed,2026-08-09,valid,,Quebec,Individual,True,Laptop,Electronics,True,3600.0,3240.0,included
+3013,2026-08-12,P99,C03,2.0,500,0.0,Completed,2026-08-12,valid,,Alberta,Business,True,,,False,1000.0,1000.0,included
+3014,2026-08-15,P02,C99,1.0,300,0.05,Completed,2026-08-15,valid,,,,False,Monitor,Electronics,True,300.0,285.0,included
+3018,2026-08-27,P02,C04,4.0,300,0.0,Completed,2026-08-27,valid,,British Columbia,Individual,True,Monitor,Electronics,True,1200.0,1200.0,included
+3019,31/08/2026,P04,C02,6.0,25,0.05,Completed,2026-08-31,valid,,Quebec,Individual,True,Mouse,Accessories,True,150.0,142.5,included
